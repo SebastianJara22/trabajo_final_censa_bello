@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energías Renovables y Sostenibilidad</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="mostrarAlerta()">
+    <header>
+        <h1>⚡ Energías Renovables y Sostenibilidad</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="pagina1.html">Energías Renovables</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>¿Qué son las energías renovables?</h2>
+            <p>Las energías renovables se obtienen de fuentes naturales inagotables y generan un impacto ambiental mínimo. Ejemplos: energía solar, eólica, hidroeléctrica y geotérmica.</p>
+            <img src="img/parque-solar1-1.jpg" alt="Parque Solar" class="responsive-img">
+        </section>
+
+        <section class="benefits">
+            <h2>Beneficios</h2>
+            <button onclick="toggleBeneficios()">Mostrar/Ocultar beneficios</button>
+            <ul id="lista-beneficios">
+                <li>🌱 Reducción de emisiones de CO₂</li>
+                <li>🌬️ Menos contaminación atmosférica</li>
+                <li>☀️ Recursos naturales inagotables</li>
+                <li>⚡ Impulso a comunidades energéticas</li>
+            </ul>
+        </section>
+
+        <section class="tools">
+            <button onclick="cambiarFondo()">Cambiar color de fondo</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Creado por Sebastian Jaramillo Palacio</p>
+        <p>
+            <a href="mailto:sebasjaramillo0722@gmail.com">✉️ Contacto</a> |
+            <a href="https://www.google.com" target="_blank">🌐 Google</a>
+        </p>
+        <p id="fecha-hora"></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+  
